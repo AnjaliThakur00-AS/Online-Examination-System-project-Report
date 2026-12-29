@@ -71,3 +71,5 @@ Anjali Thakur
 Note
 
 This repository contains the project documentation and report for the Online Examination System.
+## Project Report
+- Final Submission: [Online_Examination_Final_Submission.pdf](./Online_Examination_Final_Submission.pdf)
